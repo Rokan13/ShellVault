@@ -1,0 +1,5 @@
+*.enc
+*.log
+*.swp
+*~
+.vault_files/
