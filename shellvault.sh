@@ -6,7 +6,7 @@ mkdir -p "$VAULT"
 touch "$LOG"
 
 log_it() {
-  echo "[$(date '+%H:%M:%S')] $1" >> "$LOG"
+  echo "[$(date '+%Y-%m-%d %H:%M:%S')] $1" >> "$LOG"
 }
 
 start_watch() {
